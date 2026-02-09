@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>找寻牛逼</title>
+    <style>
+body { 
+    background-color: #f0f9ff; /* 浅蓝色背景 */
+    color: #333; /* 深灰色文字 */
+    font-family: "Microsoft YaHei", sans-serif; 
+    text-align: center; 
+    padding-top: 100px; 
+}
+h1 { 
+    color: #007bff; /* 蓝色标题 */
+}
+button { 
+    background: #28a745; /* 绿色按钮 */
+    color: white; 
+    border-radius: 25px; /* 圆角按钮 */
+    padding: 15px 30px; 
+    font-size: 18px;
+    border: none;
+    cursor: pointer;
+}
+    </style>
+</head>
+<body>
+    <h1>找寻牛逼吗？</h1>
+    <p>找寻不牛逼</p >
+    <br>
+    <button onclick="boom()">想看找寻的时候点一下</button>
+
+    <script>
+        function boom() {
+            alert("💥 模式启动！已摧毁所有找寻批 ");
+            document.body.style.backgroundColor = "red";
+            document.querySelector('h1').innerText = "开启找寻批轰炸模式";
+        }
+    </script>
+</body>
+</html>
